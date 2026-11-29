@@ -13,6 +13,13 @@ from infrastructure_impact.application import publication, publication_v2
 from infrastructure_impact.application import switching_analysis as analysis
 
 
+def test_publication_deadline_rechecks_early_timer():
+    node = shutil.which("node")
+    if not node:
+        pytest.skip("Node unavailable")
+    subprocess.run([node, "tests/test_publication_deadline.js"], check=True, timeout=10)
+
+
 @pytest.mark.parametrize("base", ["/", "/nested/evidence/"])
 def test_worker_asset_binding(tmp_path, monkeypatch, base):
     monkeypatch.setenv("IMPACT_BASE_PATH", base)
