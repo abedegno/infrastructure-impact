@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-27T17:35:04.684103+00:00",
+  "generated_at": "2026-11-29T19:56:20.843375+00:00",
   "review_status": "independent_human_review_pending",
   "sources": [
     {
@@ -272,6 +272,24 @@
       "capture_kind": "original_document",
       "original_sha256": "cb5b3327c97f3dd20718278feec4413c5e3a31a524319c186d0fb6c226f629fd",
       "excerpt_sha256": null
+    },
+    {
+      "source_id": "cisco-20261129-caveats",
+      "vendor": "cisco",
+      "source_url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-12/release_notes/ol-17-12-9300/caveats.html",
+      "retrieved_at": "2026-11-29T19:56:20.843375+00:00",
+      "capture_kind": "tool_excerpt",
+      "original_sha256": null,
+      "excerpt_sha256": "5f3c47ad02b51cab0ace26658a8c4032d2be4589b00816979695c0b3dbb4d6af"
+    },
+    {
+      "source_id": "cisco-20261129-complete-book",
+      "vendor": "cisco",
+      "source_url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-12/release_notes/ol-17-12-9300.pdf",
+      "retrieved_at": "2026-11-29T19:56:20.843375+00:00",
+      "capture_kind": "tool_excerpt",
+      "original_sha256": null,
+      "excerpt_sha256": "ecc556e8a784658082f54225961a3d568d9489fabd90999f05674828f5890897"
     }
   ],
   "releases": [
@@ -750,12 +768,66 @@
               "quote": "Dublin 17.12.7a"
             }
           ],
-          "build_reason": "unknown",
-          "build_reason_evidence": []
+          "build_reason": "defect_fix",
+          "build_reason_evidence": [
+            {
+              "reason": "defect_fix",
+              "basis": "resolved_caveats",
+              "advisory_id": null,
+              "predecessor": null,
+              "platforms_stated": [
+                "Catalyst 9300"
+              ],
+              "evidence": [
+                {
+                  "source_id": "cisco-20261129-caveats",
+                  "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.7a / CSCwq38052",
+                  "quote": "Unexpected reload after enable breakout mode"
+                },
+                {
+                  "source_id": "cisco-20261129-caveats",
+                  "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.7a / CSCwr19236",
+                  "quote": "Linkflap is detected"
+                },
+                {
+                  "source_id": "cisco-20261129-caveats",
+                  "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.7a / CSCws65396",
+                  "quote": "high packet drops"
+                }
+              ]
+            }
+          ]
         }
       ],
-      "build_reason": "unknown",
-      "build_reason_evidence": []
+      "build_reason": "defect_fix",
+      "build_reason_evidence": [
+        {
+          "reason": "defect_fix",
+          "basis": "resolved_caveats",
+          "advisory_id": null,
+          "predecessor": null,
+          "platforms_stated": [
+            "Catalyst 9300"
+          ],
+          "evidence": [
+            {
+              "source_id": "cisco-20261129-caveats",
+              "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.7a / CSCwq38052",
+              "quote": "Unexpected reload after enable breakout mode"
+            },
+            {
+              "source_id": "cisco-20261129-caveats",
+              "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.7a / CSCwr19236",
+              "quote": "Linkflap is detected"
+            },
+            {
+              "source_id": "cisco-20261129-caveats",
+              "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.7a / CSCws65396",
+              "quote": "high packet drops"
+            }
+          ]
+        }
+      ]
     },
     {
       "vendor": "cisco",

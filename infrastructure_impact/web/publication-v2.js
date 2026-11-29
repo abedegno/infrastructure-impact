@@ -69,7 +69,14 @@
       waiters.clear();
     };
     controller.signal.addEventListener('abort', onAbort, { once: true });
-    const timer = setTimeout(abort, Math.max(0, deadline - Date.now()));
+    // Timer delivery and the wall clock can differ by a millisecond. An early
+    // callback must not abort the operation as a user cancellation.
+    const expire = () => {
+      const remaining = deadline - Date.now();
+      if (remaining > 0) timer = setTimeout(expire, remaining);
+      else abort();
+    };
+    let timer = setTimeout(expire, Math.max(0, deadline - Date.now()));
     return {
       id: ++operationId,
       signal: controller.signal,

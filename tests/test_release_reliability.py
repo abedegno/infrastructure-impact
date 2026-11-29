@@ -6,7 +6,7 @@ from test_release_catalogue import config, evidence, release, specimen
 from infrastructure_impact.application import release_reliability as rr
 
 PUB = {"id": "release-test", "advisory_schema_version": 2}
-NOW = "2026-11-28T00:00:00Z"
+NOW = "2026-11-30T00:00:00Z"
 
 
 def build(d=None, c=None):

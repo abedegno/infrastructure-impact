@@ -1,0 +1,541 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-11-29T19:56:20.843375+00:00",
+  "review_status": "independent_human_review_pending",
+  "kind": "cisco_release_dates_and_selected_caveat_context",
+  "caveat": "Counts describe disclosure and collection, not vendor quality. Cisco-selected listings are context only and not cross-vendor comparable. Missing release dates remain unknown.",
+  "sources": [
+    {
+      "source_id": "cisco-20261129-caveats",
+      "vendor": "cisco",
+      "source_url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-12/release_notes/ol-17-12-9300/caveats.html",
+      "retrieved_at": "2026-11-29T19:56:20.843375+00:00",
+      "capture_kind": "tool_excerpt",
+      "original_sha256": null,
+      "excerpt_sha256": "5f3c47ad02b51cab0ace26658a8c4032d2be4589b00816979695c0b3dbb4d6af"
+    },
+    {
+      "source_id": "cisco-20261129-complete-book",
+      "vendor": "cisco",
+      "source_url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-12/release_notes/ol-17-12-9300.pdf",
+      "retrieved_at": "2026-11-29T19:56:20.843375+00:00",
+      "capture_kind": "tool_excerpt",
+      "original_sha256": null,
+      "excerpt_sha256": "ecc556e8a784658082f54225961a3d568d9489fabd90999f05674828f5890897"
+    }
+  ],
+  "raw_cache_root": "$CISCO_CONTEXT_CACHE",
+  "capture_policy": "Tool-returned indexed public excerpts only; original documents were not fetched because the retained Cisco robots outcome is blocked. Fingerprints cover serialized tool returns, not publisher bytes.",
+  "source_catalogue_sha256": "534447e27b48272f536f5133ad2537c1d8e3716058a25d4740b175fb6149b074",
+  "updated_catalogue_sha256": "bfaa9e1dda6c76d93f445db9b2fe0f2092d2ee8891153b59b134b4344b76efc6",
+  "document_dates": [
+    {
+      "date": "2026-08-05",
+      "date_kind": "document_revision",
+      "evidence": [
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Page metadata / Updated",
+          "quote": "Updated: August 5, 2026"
+        }
+      ]
+    },
+    {
+      "date": "2023-07-28",
+      "date_kind": "document_publication",
+      "evidence": [
+        {
+          "source_id": "cisco-20261129-complete-book",
+          "locator": "Complete book / cover / First Published",
+          "quote": "First Published: 2023-07-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-27",
+      "date_kind": "document_revision",
+      "evidence": [
+        {
+          "source_id": "cisco-20261129-complete-book",
+          "locator": "Complete book / cover / Last Modified",
+          "quote": "Last Modified: 2026-03-27"
+        }
+      ]
+    }
+  ],
+  "release_date_findings": [
+    {
+      "vendor": "cisco",
+      "train": "17.12",
+      "version": "17.12.1",
+      "status": "not_established",
+      "release_date": null,
+      "sources_tried": [
+        "cisco-20261129-caveats",
+        "cisco-20261129-complete-book"
+      ],
+      "reason": "Public release-note page and complete-book PDF provide document dates, not per-release software dates. This bounded finding does not assert no other public source exists."
+    },
+    {
+      "vendor": "cisco",
+      "train": "17.12",
+      "version": "17.12.2",
+      "status": "not_established",
+      "release_date": null,
+      "sources_tried": [
+        "cisco-20261129-caveats",
+        "cisco-20261129-complete-book"
+      ],
+      "reason": "Public release-note page and complete-book PDF provide document dates, not per-release software dates. This bounded finding does not assert no other public source exists."
+    },
+    {
+      "vendor": "cisco",
+      "train": "17.12",
+      "version": "17.12.3",
+      "status": "not_established",
+      "release_date": null,
+      "sources_tried": [
+        "cisco-20261129-caveats",
+        "cisco-20261129-complete-book"
+      ],
+      "reason": "Public release-note page and complete-book PDF provide document dates, not per-release software dates. This bounded finding does not assert no other public source exists."
+    },
+    {
+      "vendor": "cisco",
+      "train": "17.12",
+      "version": "17.12.4",
+      "status": "not_established",
+      "release_date": null,
+      "sources_tried": [
+        "cisco-20261129-caveats",
+        "cisco-20261129-complete-book"
+      ],
+      "reason": "Public release-note page and complete-book PDF provide document dates, not per-release software dates. This bounded finding does not assert no other public source exists."
+    },
+    {
+      "vendor": "cisco",
+      "train": "17.12",
+      "version": "17.12.5",
+      "status": "not_established",
+      "release_date": null,
+      "sources_tried": [
+        "cisco-20261129-caveats",
+        "cisco-20261129-complete-book"
+      ],
+      "reason": "Public release-note page and complete-book PDF provide document dates, not per-release software dates. This bounded finding does not assert no other public source exists."
+    },
+    {
+      "vendor": "cisco",
+      "train": "17.12",
+      "version": "17.12.6",
+      "status": "not_established",
+      "release_date": null,
+      "sources_tried": [
+        "cisco-20261129-caveats",
+        "cisco-20261129-complete-book"
+      ],
+      "reason": "Public release-note page and complete-book PDF provide document dates, not per-release software dates. This bounded finding does not assert no other public source exists."
+    },
+    {
+      "vendor": "cisco",
+      "train": "17.12",
+      "version": "17.12.7a",
+      "status": "not_established",
+      "release_date": null,
+      "sources_tried": [
+        "cisco-20261129-caveats",
+        "cisco-20261129-complete-book"
+      ],
+      "reason": "Public release-note page and complete-book PDF provide document dates, not per-release software dates. This bounded finding does not assert no other public source exists."
+    },
+    {
+      "vendor": "cisco",
+      "train": "17.12",
+      "version": "17.12.8",
+      "status": "not_established",
+      "release_date": null,
+      "sources_tried": [
+        "cisco-20261129-caveats",
+        "cisco-20261129-complete-book"
+      ],
+      "reason": "Public release-note page and complete-book PDF provide document dates, not per-release software dates. This bounded finding does not assert no other public source exists."
+    },
+    {
+      "vendor": "cisco",
+      "train": "17.12",
+      "version": "17.12.7",
+      "status": "not_established",
+      "release_date": null,
+      "sources_tried": [
+        "cisco-20261129-caveats",
+        "cisco-20261129-complete-book"
+      ],
+      "reason": "Public release-note page and complete-book PDF provide document dates, not per-release software dates. This bounded finding does not assert no other public source exists."
+    }
+  ],
+  "build_reason": {
+    "version": "17.12.7a",
+    "build_reason": "defect_fix",
+    "proof": {
+      "reason": "defect_fix",
+      "basis": "resolved_caveats",
+      "advisory_id": null,
+      "predecessor": null,
+      "platforms_stated": [
+        "Catalyst 9300"
+      ],
+      "evidence": [
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.7a / CSCwq38052",
+          "quote": "Unexpected reload after enable breakout mode"
+        },
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.7a / CSCwr19236",
+          "quote": "Linkflap is detected"
+        },
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.7a / CSCws65396",
+          "quote": "high packet drops"
+        }
+      ]
+    },
+    "headline_quotes": "Short headline excerpts; full selected listings are linked at the source. No claim about defect introduction, total fixes or exclusive non-security contents."
+  },
+  "resolved_caveat_context": [
+    {
+      "vendor": "cisco",
+      "family": "IOS XE",
+      "train": "17.12",
+      "version": "17.12.1",
+      "platforms_stated": [
+        "Catalyst 9300"
+      ],
+      "count": 1,
+      "caveat_ids": [
+        "CSCwd99665"
+      ],
+      "context_only": true,
+      "cross_vendor_comparable": false,
+      "listing_basis": "Cisco-selected listings",
+      "evidence": [
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.1 / CSCwd99665",
+          "quote": "CSCwd99665"
+        }
+      ]
+    },
+    {
+      "vendor": "cisco",
+      "family": "IOS XE",
+      "train": "17.12",
+      "version": "17.12.2",
+      "platforms_stated": [
+        "Catalyst 9300"
+      ],
+      "count": 5,
+      "caveat_ids": [
+        "CSCwh87343",
+        "CSCwe35651",
+        "CSCwh51416",
+        "CSCwh24851",
+        "CSCwh10596"
+      ],
+      "context_only": true,
+      "cross_vendor_comparable": false,
+      "listing_basis": "Cisco-selected listings",
+      "evidence": [
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.2 / CSCwh87343",
+          "quote": "CSCwh87343"
+        },
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.2 / CSCwe35651",
+          "quote": "CSCwe35651"
+        },
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.2 / CSCwh51416",
+          "quote": "CSCwh51416"
+        },
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.2 / CSCwh24851",
+          "quote": "CSCwh24851"
+        },
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.2 / CSCwh10596",
+          "quote": "CSCwh10596"
+        }
+      ]
+    },
+    {
+      "vendor": "cisco",
+      "family": "IOS XE",
+      "train": "17.12",
+      "version": "17.12.3",
+      "platforms_stated": [
+        "Catalyst 9300"
+      ],
+      "count": 7,
+      "caveat_ids": [
+        "CSCwi05972",
+        "CSCwi35710",
+        "CSCwh91517",
+        "CSCwi59993",
+        "CSCwh91796",
+        "CSCwi06404",
+        "CSCwi14539"
+      ],
+      "context_only": true,
+      "cross_vendor_comparable": false,
+      "listing_basis": "Cisco-selected listings",
+      "evidence": [
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.3 / CSCwi05972",
+          "quote": "CSCwi05972"
+        },
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.3 / CSCwi35710",
+          "quote": "CSCwi35710"
+        },
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.3 / CSCwh91517",
+          "quote": "CSCwh91517"
+        },
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.3 / CSCwi59993",
+          "quote": "CSCwi59993"
+        },
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.3 / CSCwh91796",
+          "quote": "CSCwh91796"
+        },
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.3 / CSCwi06404",
+          "quote": "CSCwi06404"
+        },
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.3 / CSCwi14539",
+          "quote": "CSCwi14539"
+        }
+      ]
+    },
+    {
+      "vendor": "cisco",
+      "family": "IOS XE",
+      "train": "17.12",
+      "version": "17.12.4",
+      "platforms_stated": [
+        "Catalyst 9300"
+      ],
+      "count": 1,
+      "caveat_ids": [
+        "CSCwi70932"
+      ],
+      "context_only": true,
+      "cross_vendor_comparable": false,
+      "listing_basis": "Cisco-selected listings",
+      "evidence": [
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.4 / CSCwi70932",
+          "quote": "CSCwi70932"
+        }
+      ]
+    },
+    {
+      "vendor": "cisco",
+      "family": "IOS XE",
+      "train": "17.12",
+      "version": "17.12.5",
+      "platforms_stated": [
+        "Catalyst 9300"
+      ],
+      "count": 9,
+      "caveat_ids": [
+        "CSCwj12978",
+        "CSCwk22887",
+        "CSCwk25954",
+        "CSCwk32710",
+        "CSCwm47533",
+        "CSCwm49453",
+        "CSCwm97735",
+        "CSCwn01495",
+        "CSCwn37241"
+      ],
+      "context_only": true,
+      "cross_vendor_comparable": false,
+      "listing_basis": "Cisco-selected listings",
+      "evidence": [
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.5 / CSCwj12978",
+          "quote": "CSCwj12978"
+        },
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.5 / CSCwk22887",
+          "quote": "CSCwk22887"
+        },
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.5 / CSCwk25954",
+          "quote": "CSCwk25954"
+        },
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.5 / CSCwk32710",
+          "quote": "CSCwk32710"
+        },
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.5 / CSCwm47533",
+          "quote": "CSCwm47533"
+        },
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.5 / CSCwm49453",
+          "quote": "CSCwm49453"
+        },
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.5 / CSCwm97735",
+          "quote": "CSCwm97735"
+        },
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.5 / CSCwn01495",
+          "quote": "CSCwn01495"
+        },
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.5 / CSCwn37241",
+          "quote": "CSCwn37241"
+        }
+      ]
+    },
+    {
+      "vendor": "cisco",
+      "family": "IOS XE",
+      "train": "17.12",
+      "version": "17.12.6",
+      "platforms_stated": [
+        "Catalyst 9300"
+      ],
+      "count": 3,
+      "caveat_ids": [
+        "CSCwn98779",
+        "CSCwp19116",
+        "CSCwp92718"
+      ],
+      "context_only": true,
+      "cross_vendor_comparable": false,
+      "listing_basis": "Cisco-selected listings",
+      "evidence": [
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.6 / CSCwn98779",
+          "quote": "CSCwn98779"
+        },
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.6 / CSCwp19116",
+          "quote": "CSCwp19116"
+        },
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.6 / CSCwp92718",
+          "quote": "CSCwp92718"
+        }
+      ]
+    },
+    {
+      "vendor": "cisco",
+      "family": "IOS XE",
+      "train": "17.12",
+      "version": "17.12.7a",
+      "platforms_stated": [
+        "Catalyst 9300"
+      ],
+      "count": 3,
+      "caveat_ids": [
+        "CSCwq38052",
+        "CSCwr19236",
+        "CSCws65396"
+      ],
+      "context_only": true,
+      "cross_vendor_comparable": false,
+      "listing_basis": "Cisco-selected listings",
+      "evidence": [
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.7a / CSCwq38052",
+          "quote": "CSCwq38052"
+        },
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.7a / CSCwr19236",
+          "quote": "CSCwr19236"
+        },
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.7a / CSCws65396",
+          "quote": "CSCws65396"
+        }
+      ]
+    },
+    {
+      "vendor": "cisco",
+      "family": "IOS XE",
+      "train": "17.12",
+      "version": "17.12.8",
+      "platforms_stated": [
+        "Catalyst 9300"
+      ],
+      "count": 0,
+      "caveat_ids": [],
+      "context_only": true,
+      "cross_vendor_comparable": false,
+      "listing_basis": "Cisco-selected listings",
+      "evidence": [
+        {
+          "source_id": "cisco-20261129-caveats",
+          "locator": "Resolved Caveats in Cisco IOS XE Dublin 17.12.8",
+          "quote": "no resolved caveats"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Counts cover the selected public 9300 chapter tables, including security entries, not every bug fixed or every Catalyst model.",
+    "An explicit empty selected table is zero listed caveats, not zero fixed bugs. A missing table is unknown, never zero.",
+    "Document dates are not software release dates; denominators and rates remain unsupported.",
+    "A resolved-caveat section establishes defect fix contents without identifying the affected predecessor or proving a corrective respin."
+  ],
+  "retrieval_time_basis": "Local record time after tool return; exact origin retrieval time unknown.",
+  "unlisted_versions": [
+    {
+      "version": "17.12.7",
+      "count": null,
+      "status": "not_established",
+      "sources_tried": [
+        "cisco-20261129-caveats"
+      ],
+      "reason": "No dedicated resolved-caveat table for this exact version was observed; absence does not mean zero fixes."
+    }
+  ]
+}
