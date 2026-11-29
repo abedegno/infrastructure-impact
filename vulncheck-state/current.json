@@ -1,30 +1,30 @@
 {
-  "archive": "vault-20261129T205241669860Z.sqlite3.gz.fernet",
-  "sha256": "9f3410adc0a02e81df5fe17c95a8bc3bce1b4c4ea88feb68765a1684a81ab3c5",
-  "checked_at": "2026-11-29T20:52:53.586087+00:00",
-  "source_commit": "723aad7fa1085d4917e398207eeb3e661cb956c0",
+  "archive": "vault-20261129T212324049498Z.sqlite3.gz.fernet",
+  "sha256": "f6dd6afcc72ccdac74c4ba274f25c1332afb94b42ece4820284dca40e4032d55",
+  "checked_at": "2026-11-29T21:23:33.537517+00:00",
+  "source_commit": "09560a1351d0928e8aeb786a45d78d98885a4d6f",
   "private": true,
-  "database_bytes": 441131008,
+  "database_bytes": 449568768,
   "vault_limit_bytes": 536870912,
   "storage_profile": {
     "schema_version": 1,
-    "measured_at": "2026-11-29T20:52:44.793456+00:00",
-    "database_page_bytes": 441131008,
+    "measured_at": "2026-11-29T21:23:26.837205+00:00",
+    "database_page_bytes": 449568768,
     "free_page_bytes": 0,
     "tables": [
       {
         "table": "revisions",
-        "rows": 17,
-        "tracked_payload_bytes": 389373634,
+        "rows": 18,
+        "tracked_payload_bytes": 395437021,
         "columns": {
-          "normalized": 389373634
+          "normalized": 395437021
         }
       }
     ],
     "method": "Read-only aggregate accounting of fixed application payload columns. Logical byte totals count retained repetitions and exclude indexes, row overhead and unlisted columns; they are not physical per-table sizes. Source bodies, URLs, notes and review values are not returned. No snapshots, revisions or recovery history are removed."
   },
-  "compressed_bytes": 73286858,
-  "archive_bytes": 97715896,
+  "compressed_bytes": 76421933,
+  "archive_bytes": 101895992,
   "retention": {
     "legacy_git_copies_preserved": true,
     "remote_assets": "append_only",
@@ -36,8 +36,8 @@
   "remote": {
     "repository": "abedegno/infrastructure-impact",
     "release_id": 462658784,
-    "asset_id": 809847843,
+    "asset_id": 809940141,
     "tag": "collector-recovery-2026-11-29"
   },
-  "remote_readback_verified_at": "2026-11-29T20:53:03.652680+00:00"
+  "remote_readback_verified_at": "2026-11-29T21:23:44.083662+00:00"
 }
