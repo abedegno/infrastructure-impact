@@ -408,6 +408,13 @@
                         },
                         "maxItems": 20000,
                         "minItems": 1
+                      },
+                      "basis": {
+                        "enum": [
+                          "stated_predecessor",
+                          "resolved_caveats"
+                        ],
+                        "description": "Resolved-caveat listings establish fix contents without identifying an affected predecessor."
                       }
                     }
                   }
@@ -499,6 +506,13 @@
                   },
                   "maxItems": 20000,
                   "minItems": 1
+                },
+                "basis": {
+                  "enum": [
+                    "stated_predecessor",
+                    "resolved_caveats"
+                  ],
+                  "description": "Resolved-caveat listings establish fix contents without identifying an affected predecessor."
                 }
               }
             }

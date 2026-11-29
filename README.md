@@ -110,6 +110,9 @@ fix rebuild rules and duplicate records. Scientific publications include bounded
 default staircase annotations, exact/suffix/missing catalogue markers and source
 links. [Public-date research](docs/research/2026-11-27-reliability-public-dates.md)
 retains unsupported release dates and the 17.9.6 withdrawal claim as unknown.
+The [Cisco release context](docs/research/2026-11-29-cisco-release-context.md)
+records document dates separately and selected resolved-caveat counts as context
+only. These Cisco-selected listings are not cross-vendor comparable or rate inputs.
 The [round-six follow-up](docs/research/2026-11-27-round6-summary.md) deduplicates
 respin pairs while preserving model-specific observations, and separates timing
 from source-backed build reasons. Aruba 1031/1161 have advisory-stated security

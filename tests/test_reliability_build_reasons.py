@@ -122,6 +122,21 @@ def test_defect_fix_requires_predecessor_and_both_requires_two_kinds():
         cat.validate_catalogue(d)
 
 
+def test_resolved_caveats_prove_fix_contents_without_stating_a_predecessor():
+    d, _ = configured("cisco", [("17.12.7a", None)])
+    proof = reason("defect_fix")
+    proof.update(predecessor=None, basis="resolved_caveats")
+    proof["evidence"][0].update(
+        locator="Resolved Caveats in Cisco IOS XE Dublin 17.12.7a / CSCwq38052",
+        quote="Unexpected reload after enable breakout mode",
+    )
+    d["releases"][0].update(build_reason="defect_fix", build_reason_evidence=[proof])
+    cat.validate_catalogue(d)
+    proof["evidence"][0]["locator"] = "Open Caveats / CSCwq38052"
+    with pytest.raises(ValueError, match="Resolved caveat"):
+        cat.validate_catalogue(d)
+
+
 def test_resolved_pair_does_not_transfer_predecessor_to_another_model_marker():
     from test_release_reliability import selected
 

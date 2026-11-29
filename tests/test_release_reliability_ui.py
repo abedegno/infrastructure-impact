@@ -29,7 +29,7 @@ def test_browser_release_reliability_parity(tmp_path, case):
     if not node:
         pytest.skip("Node.js is unavailable")
     publication = {"id": "release-ui", "advisory_schema_version": 2}
-    report = rr.build_report(publication=publication, generated_at="2026-11-28T00:00:00Z")
+    report = rr.build_report(publication=publication, generated_at="2026-11-30T00:00:00Z")
     if case != "packaged":
         from test_reliability_corrections import configured
 

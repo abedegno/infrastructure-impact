@@ -177,11 +177,22 @@ def validate_catalogue(value):
                         for e in proof["evidence"]
                     ):
                         raise ValueError("Build reason source missing or cross-vendor")
-                    if not _literal_named(fact["version"], proof["evidence"]):
+                    if proof.get("basis") != "resolved_caveats" and not _literal_named(
+                        fact["version"], proof["evidence"]
+                    ):
                         raise ValueError("Build reason does not name the literal release")
                     if proof["reason"] == "security_fix" and not proof["advisory_id"]:
                         raise ValueError("Security build reason requires an advisory identifier")
-                    if proof["reason"] == "defect_fix":
+                    if proof.get("basis") == "resolved_caveats":
+                        if proof["reason"] != "defect_fix" or not all(
+                            "resolved caveats" in e["locator"].lower()
+                            and _literal_named(fact["version"], [{"quote": e["locator"]}])
+                            for e in proof["evidence"]
+                        ):
+                            raise ValueError("Resolved caveat reason requires its release heading")
+                    if proof["reason"] == "defect_fix" and (
+                        proof.get("basis") != "resolved_caveats" or proof["predecessor"] is not None
+                    ):
                         predecessor = proof["predecessor"]
                         if (
                             not predecessor

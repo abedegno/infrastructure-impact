@@ -788,12 +788,23 @@
             for (const p of proofs) {
               if (!p.evidence.every((e) => sources.get(e.source_id)?.vendor === f.vendor))
                 fail('build reason source missing or cross-vendor');
-              if (!literalNamed(f.version, p.evidence))
+              if (p.basis !== 'resolved_caveats' && !literalNamed(f.version, p.evidence))
                 fail('build reason does not name literal release');
               if (p.reason === 'security_fix' && !p.advisory_id)
                 fail('security build reason requires advisory identifier');
               if (
+                p.basis === 'resolved_caveats' &&
+                (p.reason !== 'defect_fix' ||
+                  !p.evidence.every(
+                    (e) =>
+                      /resolved caveats/i.test(e.locator) &&
+                      literalNamed(f.version, [{ quote: e.locator }]),
+                  ))
+              )
+                fail('Resolved caveat reason requires its release heading');
+              if (
                 p.reason === 'defect_fix' &&
+                (p.basis !== 'resolved_caveats' || p.predecessor !== null) &&
                 (!p.predecessor ||
                   p.predecessor === f.version ||
                   !equal(
