@@ -1,30 +1,30 @@
 {
-  "archive": "vault-20261201T030759389245Z.sqlite3.gz.fernet",
-  "sha256": "2c23156c5ba9ee8941d0b3857b8076cf75f6f67ff7206c1d99b5e429e8c3a4ab",
-  "checked_at": "2026-12-01T03:08:12.049837+00:00",
+  "archive": "vault-20261202T111811100425Z.sqlite3.gz.fernet",
+  "sha256": "98cb2e27d1079aaf6a2fa7000bfe7b0ba29c587adb4d7f76870193844c9e39f8",
+  "checked_at": "2026-12-02T11:18:23.427073+00:00",
   "source_commit": "09560a1351d0928e8aeb786a45d78d98885a4d6f",
   "private": true,
-  "database_bytes": 458031104,
+  "database_bytes": 466505728,
   "vault_limit_bytes": 536870912,
   "storage_profile": {
     "schema_version": 1,
-    "measured_at": "2026-12-01T03:08:01.103031+00:00",
-    "database_page_bytes": 458031104,
+    "measured_at": "2026-12-02T11:18:14.164486+00:00",
+    "database_page_bytes": 466505728,
     "free_page_bytes": 0,
     "tables": [
       {
         "table": "revisions",
-        "rows": 19,
-        "tracked_payload_bytes": 401512012,
+        "rows": 20,
+        "tracked_payload_bytes": 407595743,
         "columns": {
-          "normalized": 401512012
+          "normalized": 407595743
         }
       }
     ],
     "method": "Read-only aggregate accounting of fixed application payload columns. Logical byte totals count retained repetitions and exclude indexes, row overhead and unlisted columns; they are not physical per-table sizes. Source bodies, URLs, notes and review values are not returned. No snapshots, revisions or recovery history are removed."
   },
-  "compressed_bytes": 79572647,
-  "archive_bytes": 106096952,
+  "compressed_bytes": 82727992,
+  "archive_bytes": 110304076,
   "retention": {
     "legacy_git_copies_preserved": true,
     "remote_assets": "append_only",
@@ -35,9 +35,9 @@
   "storage_backend": "github-draft-release-v1",
   "remote": {
     "repository": "abedegno/infrastructure-impact",
-    "release_id": 464227182,
-    "asset_id": 815538089,
-    "tag": "collector-recovery-2026-12-01"
+    "release_id": 466194493,
+    "asset_id": 821906294,
+    "tag": "collector-recovery-2026-12-02"
   },
-  "remote_readback_verified_at": "2026-12-01T03:08:25.608169+00:00"
+  "remote_readback_verified_at": "2026-12-02T11:18:37.570827+00:00"
 }
