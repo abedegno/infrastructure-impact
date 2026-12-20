@@ -67,7 +67,7 @@ jobs:
             --output "$PUBLIC_OUTPUT" > "$RETRY_TEMP/verified.json"
           GENERATION="$(python -c 'import json, sys; from pathlib import Path; print(json.loads(Path(sys.argv[1]).read_text())["generation"])' "$RETRY_TEMP/verified.json")"
           printf 'generation=%s\n' "$GENERATION" >> "$GITHUB_OUTPUT"
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         id: pages_upload
         with:
           path: ${{ runner.temp }}/public-publication

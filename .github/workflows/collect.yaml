@@ -391,7 +391,7 @@ jobs:
           name: vulncheck-status
           path: ${{ runner.temp }}/vulncheck-status.json
           if-no-files-found: warn
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         id: pages_upload
         if: ${{ success() && ((steps.protocol.outputs.protocol == 'effects-v1' && steps.hosted.outputs.recovery_ready == 'true' && (steps.hosted.outputs.mode == 'ordinary' || steps.hosted.outputs.mode == 'apply') && steps.hosted.outputs.publish_ready == 'true') || (steps.protocol.outputs.protocol == 'legacy-ordinary-v0' && steps.hosted.outputs.legacy_started == 'true' && steps.hosted.outcome == 'success')) }}
         with:
