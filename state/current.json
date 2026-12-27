@@ -1,71 +1,71 @@
 {
-  "archive": "vault-20261226T181247319351Z.sqlite3.xz.fernet",
-  "sha256": "911b5a8787c14483e9c35dde7c3b5daf43497d5705173da785ea85c15ceec4d8",
-  "checked_at": "2026-12-26T18:15:35.548874+00:00",
+  "archive": "vault-20261227T184152586603Z.sqlite3.xz.fernet",
+  "sha256": "0a42461f2c233035b3b09e3d94064f43d6b440e03e0125a665b972ef662ef171",
+  "checked_at": "2026-12-27T18:45:02.417542+00:00",
   "source_commit": "09560a1351d0928e8aeb786a45d78d98885a4d6f",
   "private": true,
-  "database_bytes": 1786667008,
+  "database_bytes": 1795862528,
   "vault_limit_bytes": 2147483648,
   "storage_profile": {
     "schema_version": 1,
-    "measured_at": "2026-12-26T18:12:56.862952+00:00",
-    "database_page_bytes": 1786667008,
+    "measured_at": "2026-12-27T18:42:03.280035+00:00",
+    "database_page_bytes": 1795862528,
     "free_page_bytes": 0,
     "tables": [
       {
         "table": "evidence",
-        "rows": 9622,
-        "tracked_payload_bytes": 1050569439,
+        "rows": 9679,
+        "tracked_payload_bytes": 1058245061,
         "columns": {
-          "raw": 1050569439
+          "raw": 1058245061
         }
       },
       {
         "table": "revisions",
-        "rows": 10917,
-        "tracked_payload_bytes": 621325988,
+        "rows": 10948,
+        "tracked_payload_bytes": 622482293,
         "columns": {
-          "normalized": 621325988
+          "normalized": 622482293
         }
       },
       {
         "table": "reference_documents",
-        "rows": 246,
-        "tracked_payload_bytes": 49362128,
+        "rows": 249,
+        "tracked_payload_bytes": 49401479,
         "columns": {
-          "normalized": 49362128
+          "normalized": 49401479
         }
       },
       {
         "table": "changes",
-        "rows": 535,
-        "tracked_payload_bytes": 18772410,
+        "rows": 536,
+        "tracked_payload_bytes": 18772510,
         "columns": {
-          "details": 18772410
+          "details": 18772510
         }
       },
       {
         "table": "documents",
-        "rows": 162,
-        "tracked_payload_bytes": 5833656,
+        "rows": 163,
+        "tracked_payload_bytes": 5898926,
         "columns": {
-          "text": 5833656
+          "text": 5898926
         }
       },
       {
         "table": "collection_runs",
-        "rows": 21199,
-        "tracked_payload_bytes": 2048392,
+        "rows": 21368,
+        "tracked_payload_bytes": 2064655,
         "columns": {
-          "details": 2048392
+          "details": 2064655
         }
       },
       {
         "table": "pipeline_runs",
-        "rows": 134,
-        "tracked_payload_bytes": 13621,
+        "rows": 135,
+        "tracked_payload_bytes": 13641,
         "columns": {
-          "details": 13621
+          "details": 13641
         }
       },
       {
@@ -79,8 +79,8 @@
     ],
     "method": "Read-only aggregate accounting of fixed application payload columns. Logical byte totals count retained repetitions and exclude indexes, row overhead and unlisted columns; they are not physical per-table sizes. Source bodies, URLs, notes and review values are not returned. No snapshots, revisions or recovery history are removed."
   },
-  "compressed_bytes": 57928416,
-  "archive_bytes": 77237988,
+  "compressed_bytes": 58280712,
+  "archive_bytes": 77707704,
   "retention": {
     "legacy_git_copies_preserved": true,
     "remote_assets": "append_only",
@@ -91,9 +91,9 @@
   "storage_backend": "github-draft-release-v1",
   "remote": {
     "repository": "abedegno/infrastructure-impact",
-    "release_id": 498715602,
-    "asset_id": 947915716,
-    "tag": "collector-recovery-2026-12-26"
+    "release_id": 499885408,
+    "asset_id": 953837030,
+    "tag": "collector-recovery-2026-12-27"
   },
-  "remote_readback_verified_at": "2026-12-26T18:16:00.792424+00:00"
+  "remote_readback_verified_at": "2026-12-27T18:45:21.865766+00:00"
 }
